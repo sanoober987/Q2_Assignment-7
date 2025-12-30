@@ -11,9 +11,9 @@ const Footer = () => {
                      <br />
                         <i className="underline"> Email :</i>   <Link href={"mailto:muhammadkashif462003@gmail.com"}> [muhammadkashif462003@gmail.com] </Link>
                      <br />
-                        <i className="underline">LinkedIn :</i> <Link href="https://www.linkedin.com/in/sanoober-sadhayo-5311b82b5" target="_blank">www.LinkedIn.com</Link>
+                        <i className="underline">LinkedIn :</i> <Link href="https://www.linkedin.com/in/sanoober-sadhayo-5311b82b5/" target="_blank">www.LinkedIn.com</Link>
                      <br />
-                        <i className="underline"> GitHub :</i> <Link href="https://github.com/sanoober786" >[https://github.com/sanoober786]</Link>
+                        <i className="underline"> GitHub :</i> <Link href="" >[https://github.com/sanoober786]</Link>
                      </p>
                   <div className="justify-between flex flex-col sm:flex-row border-solid border-[white] border-t-[2px] pt-2 items-end gap-8 ">
                     <div className="flex flex-col sm:flex-row gap-6 items-center">
